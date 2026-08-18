@@ -1,0 +1,49 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id        String   @id @default(cuid())
+  username  String   @unique
+  name      String
+  bio       String   @default("")
+  createdAt DateTime @default(now())
+  entries   Entry[]
+}
+
+model Game {
+  id           String   @id @default(cuid())
+  externalId   String   @unique
+  slug         String   @unique
+  name         String
+  released     String?
+  coverUrl     String?
+  description  String   @default("")
+  platforms    String   @default("")
+  genres       String   @default("")
+  entries      Entry[]
+}
+
+model Entry {
+  id        String   @id @default(cuid())
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  userId    String
+  game      Game     @relation(fields: [gameId], references: [id], onDelete: Cascade)
+  gameId    String
+  rating    Int?
+  review    String   @default("")
+  spoiler   Boolean  @default(false)
+  status    String   @default("played")
+  playedOn  DateTime @default(now())
+  liked     Boolean  @default(false)
+  replay    Boolean  @default(false)
+  createdAt DateTime @default(now())
+
+  @@index([userId, playedOn])
+  @@index([gameId])
+}

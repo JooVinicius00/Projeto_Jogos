@@ -1,0 +1,202 @@
+[
+  {
+    "externalId": "local-3498",
+    "slug": "grand-theft-auto-v",
+    "name": "Grand Theft Auto V",
+    "released": "2013-09-17",
+    "coverUrl": "https://media.rawg.io/media/games/456/456dea5e1c7e3cd07060c14e96612001.jpg",
+    "description": "Rockstar's open world crime epic set in Los Santos, following three criminals whose stories intertwine across heists and chaos.",
+    "platforms": "PC, PlayStation 5, Xbox Series X|S",
+    "genres": "Action, Adventure"
+  },
+  {
+    "externalId": "local-3328",
+    "slug": "the-witcher-3-wild-hunt",
+    "name": "The Witcher 3: Wild Hunt",
+    "released": "2015-05-18",
+    "coverUrl": "https://media.rawg.io/media/games/618/618c2031a07bbff6b4f611f10b6bcdbc.jpg",
+    "description": "Geralt of Rivia hunts monsters and searches for his adopted daughter across a war-torn, story-rich open world.",
+    "platforms": "PC, PlayStation 5, Xbox Series X|S, Nintendo Switch",
+    "genres": "RPG, Adventure"
+  },
+  {
+    "externalId": "local-5286",
+    "slug": "tomb-raider",
+    "name": "Tomb Raider (2013)",
+    "released": "2013-03-05",
+    "coverUrl": "https://media.rawg.io/media/games/021/021c4e21a1824d2526f925eff6324653.jpg",
+    "description": "A young Lara Croft is shipwrecked on a hostile island and forged into a survivor.",
+    "platforms": "PC, PlayStation 4, Xbox One",
+    "genres": "Action, Adventure"
+  },
+  {
+    "externalId": "local-4200",
+    "slug": "portal-2",
+    "name": "Portal 2",
+    "released": "2011-04-18",
+    "coverUrl": "https://media.rawg.io/media/games/2ba/2bac0e87cf45e5b508f227d281c9252a.jpg",
+    "description": "A first-person puzzle game about portals, physics and a sarcastic AI.",
+    "platforms": "PC, PlayStation 3, Xbox 360",
+    "genres": "Puzzle, Shooter"
+  },
+  {
+    "externalId": "local-28",
+    "slug": "red-dead-redemption-2",
+    "name": "Red Dead Redemption 2",
+    "released": "2018-10-26",
+    "coverUrl": "https://media.rawg.io/media/games/511/5118aff5091cb3efec399c808f8c598f.jpg",
+    "description": "Arthur Morgan and the Van der Linde gang ride through the dying days of the American frontier.",
+    "platforms": "PC, PlayStation 4, Xbox One",
+    "genres": "Action, Adventure"
+  },
+  {
+    "externalId": "local-58175",
+    "slug": "god-of-war",
+    "name": "God of War (2018)",
+    "released": "2018-04-20",
+    "coverUrl": "https://media.rawg.io/media/games/4be/4be6a6ad0364751a96229c56bf69be59.jpg",
+    "description": "Kratos and his son Atreus journey through Norse myth in a single-shot, over-the-shoulder epic.",
+    "platforms": "PC, PlayStation 5",
+    "genres": "Action, Adventure, RPG"
+  },
+  {
+    "externalId": "local-32",
+    "slug": "destiny-2",
+    "name": "Destiny 2",
+    "released": "2017-09-06",
+    "coverUrl": "https://media.rawg.io/media/games/34b/34b1f1850a1c06fd971bc6ab3ac0ce0e.jpg",
+    "description": "A shared-world shooter with cooperative raids and endless loot chasing.",
+    "platforms": "PC, PlayStation 5, Xbox Series X|S",
+    "genres": "Shooter, MMO"
+  },
+  {
+    "externalId": "local-41494",
+    "slug": "cyberpunk-2077",
+    "name": "Cyberpunk 2077",
+    "released": "2020-12-10",
+    "coverUrl": "https://media.rawg.io/media/games/26d/26d4437715bee60138dab4a7c8c59c92.jpg",
+    "description": "An open-world RPG set in Night City, where body modification is the currency of power.",
+    "platforms": "PC, PlayStation 5, Xbox Series X|S",
+    "genres": "RPG, Action"
+  },
+  {
+    "externalId": "local-13536",
+    "slug": "portal",
+    "name": "Portal",
+    "released": "2007-10-09",
+    "coverUrl": "https://media.rawg.io/media/games/7fa/7fa0b586293c5861ee32490e953a4996.jpg",
+    "description": "The original portal-gun puzzle experiment, and the cake is a lie.",
+    "platforms": "PC, Xbox 360, PlayStation 3",
+    "genres": "Puzzle, Shooter"
+  },
+  {
+    "externalId": "local-422",
+    "slug": "terraria",
+    "name": "Terraria",
+    "released": "2011-05-16",
+    "coverUrl": "https://media.rawg.io/media/games/f46/f466571d536f2e3ea9e815ad17177501.jpg",
+    "description": "A 2D sandbox of digging, building and boss fights.",
+    "platforms": "PC, Nintendo Switch, PlayStation 4, Xbox One",
+    "genres": "Action, Indie, Adventure"
+  },
+  {
+    "externalId": "local-9767",
+    "slug": "hollow-knight",
+    "name": "Hollow Knight",
+    "released": "2017-02-24",
+    "coverUrl": "https://media.rawg.io/media/games/4cf/4cfc6b7f1850590a4634b08bfab308ab.jpg",
+    "description": "A hand-drawn metroidvania through the ruined insect kingdom of Hallownest.",
+    "platforms": "PC, Nintendo Switch, PlayStation 4, Xbox One",
+    "genres": "Action, Indie, Platformer"
+  },
+  {
+    "externalId": "local-326243",
+    "slug": "elden-ring",
+    "name": "Elden Ring",
+    "released": "2022-02-25",
+    "coverUrl": "https://media.rawg.io/media/games/5ec/5ecac5cb026ec26a56efcc546364e348.jpg",
+    "description": "FromSoftware's open-world action RPG written with George R. R. Martin.",
+    "platforms": "PC, PlayStation 5, Xbox Series X|S",
+    "genres": "RPG, Action"
+  },
+  {
+    "externalId": "local-22511",
+    "slug": "the-legend-of-zelda-breath-of-the-wild",
+    "name": "The Legend of Zelda: Breath of the Wild",
+    "released": "2017-03-03",
+    "coverUrl": "https://media.rawg.io/media/games/cc1/cc196a5ad763955d6532cdba236f730c.jpg",
+    "description": "Link wakes after a hundred years to a Hyrule open for climbing, cooking and gliding.",
+    "platforms": "Nintendo Switch, Wii U",
+    "genres": "Adventure, RPG"
+  },
+  {
+    "externalId": "local-802",
+    "slug": "borderlands-2",
+    "name": "Borderlands 2",
+    "released": "2012-09-18",
+    "coverUrl": "https://media.rawg.io/media/games/49c/49c3dfa4ce2f6f140cc4825868e858cb.jpg",
+    "description": "Co-op looter shooter on Pandora, with a great villain and a lot of guns.",
+    "platforms": "PC, PlayStation 4, Xbox One, Nintendo Switch",
+    "genres": "Shooter, RPG"
+  },
+  {
+    "externalId": "local-3439",
+    "slug": "life-is-strange",
+    "name": "Life is Strange",
+    "released": "2015-01-29",
+    "coverUrl": "https://media.rawg.io/media/games/562/562553814dd54e001a541e4ee83a591c.jpg",
+    "description": "An episodic story about friendship, choices and rewinding time.",
+    "platforms": "PC, PlayStation 4, Xbox One",
+    "genres": "Adventure"
+  },
+  {
+    "externalId": "local-11859",
+    "slug": "team-fortress-2",
+    "name": "Team Fortress 2",
+    "released": "2007-10-10",
+    "coverUrl": "https://media.rawg.io/media/games/46d/46d98e6910fbc0706e2948a7cc9b10c5.jpg",
+    "description": "Valve's class-based multiplayer shooter, still going.",
+    "platforms": "PC",
+    "genres": "Shooter"
+  },
+  {
+    "externalId": "local-4062",
+    "slug": "bioshock-infinite",
+    "name": "BioShock Infinite",
+    "released": "2013-03-26",
+    "coverUrl": "https://media.rawg.io/media/games/fc1/fc1307a2774506b5bd65d7e8424664a7.jpg",
+    "description": "Booker DeWitt is sent to the floating city of Columbia to bring back a girl and wipe away a debt.",
+    "platforms": "PC, PlayStation 3, Xbox 360",
+    "genres": "Shooter, Adventure"
+  },
+  {
+    "externalId": "local-19710",
+    "slug": "stardew-valley",
+    "name": "Stardew Valley",
+    "released": "2016-02-25",
+    "coverUrl": "https://media.rawg.io/media/games/713/713269608dc8f2f40f5a670a14b2de94.jpg",
+    "description": "Inherit a farm, grow crops, befriend the town, forget what year it is.",
+    "platforms": "PC, Nintendo Switch, PlayStation 4, Xbox One",
+    "genres": "Simulation, Indie, RPG"
+  },
+  {
+    "externalId": "local-278",
+    "slug": "horizon-zero-dawn",
+    "name": "Horizon Zero Dawn",
+    "released": "2017-02-28",
+    "coverUrl": "https://media.rawg.io/media/games/b7d/b7d3f1715fa8381a4e780173a197a615.jpg",
+    "description": "Aloy hunts machine beasts in a post-post-apocalyptic world reclaimed by nature.",
+    "platforms": "PC, PlayStation 5",
+    "genres": "Action, RPG"
+  },
+  {
+    "externalId": "local-28179",
+    "slug": "hades",
+    "name": "Hades",
+    "released": "2020-09-17",
+    "coverUrl": "https://media.rawg.io/media/games/1f4/1f47a270b8f241e4676b14d39ec620f7.jpg",
+    "description": "Escape the underworld again and again in Supergiant's roguelike.",
+    "platforms": "PC, Nintendo Switch, PlayStation 5, Xbox Series X|S",
+    "genres": "Action, Indie, Roguelike"
+  }
+]
